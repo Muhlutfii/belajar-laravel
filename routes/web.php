@@ -3,7 +3,9 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\MataKuliahController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\ProfilController;
 
+Route::get('/profil', [ProfilController::class, 'index']);
 Route::get('/', function () {
     return view('welcome');
 });
