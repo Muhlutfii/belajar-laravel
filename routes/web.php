@@ -7,7 +7,9 @@ use App\Http\Controllers\AuthController;
 Route::get('/', function () {
     return view('welcome');
 });
-
+Route::get('/tentang', function () {
+    return "Portal Akademik Versi 1.1";
+});
 
 Route::prefix('matakuliah')->group(function () {
     Route::get('/', [MataKuliahController::class, 'index']);
