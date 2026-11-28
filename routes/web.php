@@ -6,6 +6,9 @@ use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ProfilController;
 
 Route::get('/profil', [ProfilController::class, 'index']);
+Route::get('/kontak', function () {
+    return view('kontak');
+});
 Route::get('/', function () {
     return view('welcome');
 });
